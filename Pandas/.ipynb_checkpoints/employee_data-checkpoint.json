@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "Name": "Rahul Sharma",
+    "Age": 25,
+    "Department": "Engineering",
+    "Salary": 55000
+  },
+  {
+    "id": 2,
+    "Name": "Anita Verma",
+    "Age": 29,
+    "Department": "Marketing",
+    "Salary": 62000
+  },
+  {
+    "id": 3,
+    "Name": "Karan Patel",
+    "Age": 31,
+    "Department": "Finance",
+    "Salary": 70000
+  },
+  {
+    "id": 4,
+    "Name": "Priya Singh",
+    "Age": 27,
+    "Department": "Human Resources",
+    "Salary": 58000
+  },
+  {
+    "id": 5,
+    "Name": "Aman Gupta",
+    "Age": 34,
+    "Department": "Engineering",
+    "Salary": 76000
+  }
+]
